@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rami's Word Counter 🎀</title>
+
+<style>
+body {
+  background: #ffe6f0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #c04480;
+  padding: 50px 15px;
+}
+
+.container {
+  background: white;
+  max-width: 400px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px #e8a5c5;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+#count {
+  font-size: 90px;
+  font-weight: bold;
+  margin: 25px;
+}
+
+button {
+  background: #f48ab6;
+  color: white;
+  border: none;
+  padding: 15px 22px;
+  margin: 7px;
+  border-radius: 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d95d96;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>🎀 Rami's Word Counter 🎀</h1>
+<p>Every word counts! 💗</p>
+
+<div id="count">0</div>
+
+<button onclick="change(1)">+1 Word</button>
+<button onclick="change(-1)">-1 Word</button>
+
+<br>
+
+<button onclick="reset()">Reset</button>
+
+<p>Happy writing! ✨</p>
+
+</div>
+
+<script>
+let total = 0;
+
+function change(amount) {
+  total = Math.max(0, total + amount);
+  document.getElementById("count").innerText = total;
+}
+
+function reset() {
+  total = 0;
+  document.getElementById("count").innerText = 0;
+}
+</script>
+
+</body>
+</html>
